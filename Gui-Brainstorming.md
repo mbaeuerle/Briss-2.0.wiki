@@ -6,6 +6,7 @@
 * If view is totally separated from model change GUI to javaFX
 
 
+
 Current functionality:
 * load file
 * exclude pages
